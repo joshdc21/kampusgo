@@ -1,5 +1,7 @@
 <resources>
     <string name="app_name">KampusGo</string>
+    <string name="location_rationale">This app needs your location once, to record that you are on campus.</string>
+    <string name="camera_rationale">This app needs the camera once, to attach a photo you can see on this screen.</string>
     <string-array name="majors">
         <item>Informatics</item>
         <item>Information Systems</item>
